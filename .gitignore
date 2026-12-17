@@ -1,0 +1,18 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Assessment datasets
+data/
+
+# Local model and diagnostic outputs
+final_model.joblib
+random_forest_*.csv
+
+# Keep only the final December chart
+scorer_results/*
+!scorer_results/candidate_december.png
