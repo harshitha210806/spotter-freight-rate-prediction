@@ -2,7 +2,7 @@
 
 A machine learning solution for predicting freight shipment rates using historical shipment information, engineered features, and chronological model validation.
 
-See `Freight_Rate_ML_Assessment.pdf` for the original assessment instructions.
+The original assessment instructions and datasets are supplied separately and are not included in this repository.
 
 ## 1. Project Objective
 
@@ -127,6 +127,18 @@ Install dependencies:
 ```bash
 python -m pip install -r requirements.txt
 ```
+
+### Dataset Setup
+
+Create a `data` directory and place the assessment-provided files inside it:
+
+- `train-test.csv`
+- `validation.csv`
+- `validation-predictions-template.csv`
+- `december-chart-inputs.csv`
+
+These files are excluded from this public repository.
+
 
 ## 9. Run the Project
 
